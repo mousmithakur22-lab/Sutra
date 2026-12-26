@@ -2,13 +2,11 @@
 
 Beyond Words. Connected by Understanding.
 
-[Open SUTRA](https://mousmithakur22-lab.github.io/Sutra/) · [Deployment status](https://github.com/mousmithakur22-lab/Sutra/actions/workflows/pages.yml)
-
 SUTRA is an educational Indian Sign Language prototype for non-commercial learning and research. See the dataset and media credits below before reusing any assets.
 
 ## Website updates
 
-Push changes to `main` to run the tests and deploy the web build to GitHub Pages. The web link stays the same. Android installs require a separate APK update. The public repository excludes APKs, signing keys and generated builds.
+Source is maintained in the private GitHub repository. Publish the private website separately. Android installs require a separate APK update. The repository excludes APKs, signing keys and generated builds.
 
 ## Windows par kholein
 
