@@ -1,0 +1,30 @@
+.video-call .split{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
+.video-call .setup,.video-call form,.my-caption{display:grid;gap:14px}
+.video-call .setup>*{margin:0}
+.video-call .setup button{justify-content:center}
+.video-call textarea{width:100%;resize:vertical;margin:0;font-size:.96rem}
+.video-call .warn{margin:0 0 16px}
+.video-call .call-stage{position:relative;background:#eee8ff;border-radius:18px;overflow:hidden;aspect-ratio:16/10;display:grid;place-items:center}
+.call-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#211b32}
+.call-stage.connected .self{inset:10px 10px auto auto;width:25%;height:28%;border-radius:10px;border:2px solid #fff}
+.call-stage>small{position:absolute;background:#211b32;color:white;border-radius:10px;padding:4px 10px;top:10px;right:10px}
+.call-intro{text-align:center;padding:12px}
+.call-intro svg{color:var(--purple);width:42px;height:42px}
+.call-intro p{margin:6px 0 0}
+.video-call ol{padding-left:22px;line-height:1.55;color:var(--dim);margin-bottom:0}
+.video-call li+li{margin-top:9px}
+.video-call .call-stage+h3,.video-call .controls{margin-top:18px}
+.video-call .hangup{background:#bd3050}
+.their-caption,.my-caption{margin-top:10px;padding:14px 16px;border-radius:14px;background:#f4f0fe;overflow-wrap:anywhere}
+.my-caption{gap:6px}
+.their-caption{background:#2c2240;color:white;text-align:center}
+.their-caption small{color:#e0d7ff}
+.their-caption strong,.my-caption strong{display:block;font:800 1.4rem Nunito}
+.hero .call-link{margin-top:14px;width:fit-content}
+@media(max-width:790px){
+ .video-call .split{grid-template-columns:1fr;gap:14px}
+ .video-call .controls{gap:6px}
+ .video-call .controls button{font-size:.84rem;padding:11px 8px;gap:5px}
+ .video-call .call-stage{aspect-ratio:4/3}
+ .hero .call-link{margin-inline:auto}
+}

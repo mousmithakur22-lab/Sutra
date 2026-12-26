@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-102 -102 204 204">
+<defs>
+ <radialGradient id="petal" cx=".47" cy=".26" r=".8"><stop stop-color="#d5b4ff"/><stop offset=".56" stop-color="#b387f7"/><stop offset="1" stop-color="#9261dd"/></radialGradient>
+ <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffbe3"/><stop offset="1" stop-color="#ffe39c"/></linearGradient>
+ <path id="shine" d="M-21 -74Q-13 -90 4 -86" fill="none" stroke-linecap="round" stroke="white" opacity=".5" stroke-width="6"/>
+ <g id="eye"><ellipse rx="7.7" ry="10.4" fill="#40234c"/><circle cx="-2.3" cy="-4" r="3" fill="white"/><circle cx="2.5" cy="3" r="1.35" fill="white"/></g>
+</defs>
+<path d="M-28 -67C-23 -107 24 -107 28 -67C60 -91 92 -55 67 -28C108 -23 106 26 67 28C91 61 56 92 28 67C23 107 -25 106 -28 67C-60 92 -92 56 -67 28C-108 22 -106 -24 -67 -28C-92 -59 -54 -92 -28 -67Z" fill="url(#petal)" stroke="#6935ac" stroke-width="5.2" stroke-linejoin="round"/>
+<use href="#shine"/><use href="#shine" transform="rotate(-45)"/><use href="#shine" transform="rotate(-90)"/><use href="#shine" transform="rotate(45)"/>
+<circle r="58" cy="3" fill="#773abe" opacity=".4"/>
+<circle r="55" fill="url(#cream)" stroke="#6e3c94" stroke-width="4"/>
+<ellipse cx="-32" cy="13" rx="11" ry="6" fill="#ffafa2"/><ellipse cx="32" cy="13" rx="11" ry="6" fill="#ffafa2"/>
+<use href="#eye" x="-22" y="-4"/><use href="#eye" x="22" y="-4"/>
+<path d="M-10 12Q0 16 10 12Q8 27 0 27Q-9 26 -10 12" fill="#53244b" stroke="#53244b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-6 21Q-1 17 6 21Q1 31 -6 21" fill="#ff838e"/>
+</svg>
